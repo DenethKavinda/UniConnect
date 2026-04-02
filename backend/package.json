@@ -4,8 +4,9 @@
   "description": "UniConnect backend",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "nodemon server.js"
+    "start": "node init && node server.js",
+    "dev": "node init && nodemon server.js",
+    "dev:fresh": "node init && npx --yes kill-port 5000 && nodemon server.js"
   },
   "keywords": [],
   "author": "",
